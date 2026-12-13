@@ -1,6 +1,13 @@
 # AI Quota & Spend Dashboard
 
+[![CI](https://github.com/sumoward/ai-quota-dashboard/actions/workflows/ci.yml/badge.svg)](https://github.com/sumoward/ai-quota-dashboard/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![Manifest V3](https://img.shields.io/badge/Chrome-Manifest%20V3-4285F4.svg)](https://developer.chrome.com/docs/extensions/develop/migrate/what-is-mv3)
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-FFDD00?logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/sumoward)
+
 A Manifest V3 Chrome extension (inspired by Omarchy's `omarchy.agents` and AI Usage plugins) to track token limits, burn pace, and prepaid balances across **Anthropic / Claude**, **OpenAI**, **Google Gemini**, **Cursor**, and **custom OpenAI-compatible** providers in one unified Side Panel and compact toolbar popup.
+
+![AI Quota & Spend Dashboard Side Panel](store/assets/02-sidepanel.png)
 
 ## Features
 
@@ -32,3 +39,11 @@ The production unpacked extension is output to `dist/`.
 3. Enable **Developer mode** (top right).
 4. Click **Load unpacked** and select the `dist/` directory.
 5. Click the extension toolbar icon for the compact popup, or click **Side Panel** to open the full dashboard. You can click **Settings → Load Demo Data** to preview immediately before adding API keys.
+
+## Chrome Web Store Packaging
+
+```bash
+npm run package:store
+```
+
+Outputs a validated Chrome Web Store ZIP under `release/`. Store listing copy, privacy answers, and 1280×800 screenshots live in [`store/`](store/). See [`PRIVACY.md`](PRIVACY.md) and [`LICENSE`](LICENSE).
