@@ -3,7 +3,7 @@
   "name": "AI Quota & Spend Dashboard",
   "short_name": "AI Quota",
   "version": "1.0.0",
-  "description": "Track token limits, burn pace, and prepaid balances across Claude, OpenAI, Gemini, Cursor, and custom AI providers in one side panel.",
+  "description": "Track token limits, burn pace, and prepaid balances across Claude, OpenAI, Gemini, Cursor, and custom AI providers.",
   "permissions": [
     "storage",
     "alarms",
