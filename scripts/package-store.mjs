@@ -12,7 +12,7 @@ execFileSync(process.execPath, [join(root, 'node_modules/vite/bin/vite.js'), 'bu
 
 const manifestPath = join(dist, 'manifest.json');
 const manifest = JSON.parse(await readFile(manifestPath, 'utf8'));
-const versionParts = typeof manifest.version === 'string' && /^\d+(\.\d+){0,3}$/.test(manifest.version)
+const versionParts = typeof manifest.version === 'string' && /^(0|[1-9]\d*)(\.(0|[1-9]\d*)){0,3}$/.test(manifest.version)
   ? manifest.version.split('.').map(Number)
   : null;
 if (!versionParts || versionParts.every((n) => n === 0) || versionParts.some((n) => n > 65535)) {
