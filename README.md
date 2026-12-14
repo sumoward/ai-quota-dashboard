@@ -47,3 +47,17 @@ npm run package:store
 ```
 
 Outputs a validated Chrome Web Store ZIP under `release/`. Store listing copy, privacy answers, and 1280×800 screenshots live in [`store/`](store/). See [`PRIVACY.md`](PRIVACY.md) and [`LICENSE`](LICENSE).
+
+## Documentation
+
+- [Wiki](https://github.com/sumoward/ai-quota-dashboard/wiki) — [Home](https://github.com/sumoward/ai-quota-dashboard/wiki/Home), [Setup and Build](https://github.com/sumoward/ai-quota-dashboard/wiki/Setup-and-Build), [Architecture](https://github.com/sumoward/ai-quota-dashboard/wiki/Architecture), [Usage and FAQ](https://github.com/sumoward/ai-quota-dashboard/wiki/Usage-and-FAQ)
+- [AI & Agent Lessons Learned](https://github.com/sumoward/ai-quota-dashboard/wiki/AI-Lessons-Learned)
+- Part of Brian Ward's open learning lab at [sumoward.github.io](https://sumoward.github.io).
+
+## Contributing & security
+
+See [CONTRIBUTING.md](CONTRIBUTING.md), [SECURITY.md](SECURITY.md), and [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md). Bug reports and feature requests: please use the issue templates.
+
+## Licence
+
+[MIT](LICENSE) © Brian Ward.
